@@ -1,0 +1,21 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# 0.165 breaks every request (its telemetry calls opentelemetry get_logger with the wrong arguments); 0.141.1 is tested.
+fastapi==0.141.1
+uvicorn[standard]
+sqlmodel
+psycopg2-binary
+psycopg[binary]
+alembic
+passlib
+bcrypt==4.0.1
+python-jose[cryptography]
+langgraph
+langchain-core
+langchain-openai
+pytest
+httpx
+python-dotenv
+email-validator
+google-auth
+requests
+tzdata

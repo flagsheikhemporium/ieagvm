@@ -1,0 +1,13 @@
+// 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+import { KeyRound } from "lucide-react";
+import { AuthPlaceholder } from "@/components/auth-placeholder";
+
+export default function ForgotPasswordPage() {
+  return (
+    <AuthPlaceholder
+      icon={KeyRound}
+      title="Reset your password"
+      description="Password reset isn't wired up yet. Contact your admin to regain access to your account."
+    />
+  );
+}

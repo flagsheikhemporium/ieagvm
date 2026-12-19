@@ -1,0 +1,14 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.db
+*.log
+
+# Private notes kept on the laptop only
+local_docs/
+
+# Planning documents stay local
+docs/*.md

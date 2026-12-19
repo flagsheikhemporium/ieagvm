@@ -1,0 +1,5 @@
+{
+  "framework": "fastapi",
+  "regions": ["sin1"],
+  "crons": [{ "path": "/cron/notifications", "schedule": "30 3 * * *" }]
+}
